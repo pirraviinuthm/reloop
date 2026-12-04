@@ -5,7 +5,7 @@ ReLoop connects businesses that have leftover materials (cafes, tailors, worksho
 - **Course:** BIC31502 Creativity and Innovation, Universiti Tun Hussein Onn Malaysia (UTHM)
 - **Main goal:** SDG 9, Industry, Innovation and Infrastructure (targets 9.3 and 9.4)
 - **Also supports:** SDG 12, Responsible Consumption and Production
-- **Live site:** _add your GitHub Pages / Netlify link here_
+- **Live site:** https://pirraviinuthm.github.io/reloop/
 - **Walkthrough video:** _add your YouTube link here_
 
 ## Test accounts
