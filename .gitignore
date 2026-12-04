@@ -1,0 +1,11 @@
+# Course documents: do not publish
+*.pdf
+
+# Local backups and test leftovers
+*.backup.html
+__shot.html
+
+# Editor / OS files
+.vscode/
+.DS_Store
+Thumbs.db
